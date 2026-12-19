@@ -1,0 +1,18 @@
+{
+  "name": "videodesk-agents",
+  "displayName": "VideoDesk Agents",
+  "version": "0.1.0",
+  "description": "Human-gated pipeline for 10–12 minute English explainers (tech, finance, news) for an Indian audience. Script team, FilmCraft edit team, independent QA, retention research, and post-publish learnings. Agents never upload or publish.",
+  "author": {
+    "name": "Yash Agarwal",
+    "url": "https://github.com/yash-agarwal-03"
+  },
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "filmcraft",
+    "script",
+    "video-editing",
+    "explainers"
+  ]
+}

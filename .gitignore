@@ -1,0 +1,35 @@
+.DS_Store
+.env
+.env.*
+credentials
+*.pem
+*.key
+.ssh/
+.ssh
+
+# FilmCraft project files and user media (keep markdown episode notes)
+*.fcproj
+*.fcproj.lock
+episodes/**/media/
+episodes/**/*.mp4
+episodes/**/*.mov
+episodes/**/*.mkv
+episodes/**/*.m4v
+episodes/**/*.wav
+episodes/**/*.aiff
+episodes/**/*.aif
+episodes/**/*.flac
+episodes/**/*.mp3
+episodes/**/*.aac
+episodes/**/*.m4a
+episodes/**/*.png
+episodes/**/*.jpg
+episodes/**/*.jpeg
+episodes/**/*.psd
+episodes/**/*.exr
+!episodes/.gitkeep
+
+# Local Claude / MCP copies (use .mcp.json.example)
+.mcp.json
+.claude/settings.local.json
+*.log
