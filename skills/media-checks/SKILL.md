@@ -20,10 +20,10 @@ Record: codec, width/height, fps (`avg_frame_rate`), duration, sample rate, chan
 ## ffmpeg — loudness (local export)
 
 ```bash
-ffmpeg -nostats -i "/ABS/PATH/export.mp4" -filter_complex ebur128=framelog=verbose -f null -
+ffmpeg -hide_banner -nostats -i "/ABS/PATH/export.mp4" -map 0:a:0 -af ebur128=peak=true -f null - 2>&1 | tail -n 14
 ```
 
-Look at **I:** integrated LUFS. YouTube target is **−14 LUFS** (matches `file.exportMedia` `loudnessLufs: -14`). True peak below **−1 dBTP** is a reasonable QA bar. Do not invent a LUFS number if the filter did not run.
+Read the **Summary** block: `I:` is integrated loudness (LUFS) and `Peak:` under True peak is dBTP. YouTube target is **−14 LUFS** (matches `file.exportMedia` `loudnessLufs: -14`). True peak below **−1 dBTP** is a reasonable QA bar. Do not invent a number if the filter did not run.
 
 Short WAV of a region (local only):
 
@@ -42,6 +42,8 @@ whisper "/ABS/PATH/export.mp4" --language en --output_dir "/ABS/PATH/qa" --outpu
 ```
 
 Diff against `script.md` VO. List misses as QA P0/P1. Do not send audio to a hosted STT unless the human says so.
+
+For captions, the same command with `--output_format srt` writes an SRT that FilmCraft can take with `captions.import`. Check names, numbers, and Indian terms (lakh, crore, NPCI, SEBI) by hand before importing; speech-to-text often gets them wrong.
 
 ## yt-dlp — reference only
 

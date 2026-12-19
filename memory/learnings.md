@@ -58,4 +58,4 @@ Status: `open` | `confirmed` | `retired`
 - **Applies:** G7+
 - **Lesson:** New channel: skip `analytics-agent` until a Studio CSV / Analytics export lands in the episode folder. Do not hallucinate retention graphs.
 - **Evidence:** Channel is new.
-- **Action:** Producer says “no analytics file — skip” rather than inventing numbers.
+- **Action:** Retention-researcher says “no analytics file — skip” and does not call analytics-agent, rather than inventing numbers.

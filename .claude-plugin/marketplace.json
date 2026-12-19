@@ -1,0 +1,15 @@
+{
+  "name": "videodesk-agents",
+  "description": "VideoDesk Agents — personal plugin catalog (yash-agarwal-03)",
+  "owner": {
+    "name": "Yash Agarwal",
+    "url": "https://github.com/yash-agarwal-03"
+  },
+  "plugins": [
+    {
+      "name": "videodesk-agents",
+      "source": "./",
+      "description": "Human-gated YouTube explainer pipeline: script team, FilmCraft edit team, independent QA, learnings. Never uploads."
+    }
+  ]
+}

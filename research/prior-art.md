@@ -105,7 +105,20 @@ Do **not** invent a VideoDesk `timeline.json` interchange. FilmCraft’s project
 
 ## Dot
 
-Dot is the friend’s existing news/research agent. This pack authors against a future Mac mini hookup: drop Dot output into `episodes/<id>/research.md` or `dot-brief.md`. `retention-researcher` reads it. No agent here should re-implement Dot’s news crawl.
+Dot is the friend’s existing news/research agent. This pack authors against a future Mac mini hookup: drop Dot output into `episodes/<id>/dot-brief.md`. Script-lead, fact-checker, and retention-researcher read it. No agent here should re-implement Dot’s news crawl.
+
+## Claude Code mechanics this pack relies on
+
+Checked against https://code.claude.com/docs/en/sub-agents and https://code.claude.com/docs/en/plugins/components.
+
+- **Nested subagents.** Since Claude Code v2.1.219 a subagent can spawn its own subagents, up to three layers below the main conversation by default (`CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH`; `1` turns nesting off). Run as `--agent videodesk-agents:producer`, the chain is producer (main) → lead (1) → specialist (2). Earlier versions could not nest, which is why some older packs chain everything from the main conversation.
+- **Specialists cannot delegate.** Every specialist lists `Agent` in `disallowedTools`. Leads and retention-researcher keep it.
+- **Models on nested agents.** A nested subagent with its own `model` field runs on that model; only `inherit` / no field falls back to the parent’s model. Every agent here sets `model`, so a haiku producer does not drag the opus leads down.
+- **Main-thread agent.** `claude --agent <plugin>:<name>` runs the session as that agent. Subagents cannot use `AskUserQuestion`, so gates are asked from the main thread.
+- **Plugin agent fields.** Supported: `name`, `description`, `model`, `effort`, `maxTurns`, `tools`, `disallowedTools`, `skills`, `memory`, `background`, `omitClaudeMd`, `isolation`, `color`. Plugin agents ignore `permissionMode`, `hooks`, and `mcpServers`.
+- **MCP tool names.** `claude mcp add filmcraft` gives `mcp__filmcraft__<tool>`. A server from the plugin’s own `.mcp.json` gives `mcp__plugin_videodesk-agents_filmcraft__<tool>`. `disallowedTools` lists both forms.
+- **CLAUDE.md.** A plugin-root `CLAUDE.md` is not loaded for an installed plugin (`claude plugin validate` warns). It does load as project context when Claude runs from this folder. Gate rules are repeated in the producer prompt for that reason.
+- **Marketplace.** `.claude-plugin/marketplace.json` lists this repo’s root (`"source": "./"`) so `claude plugin marketplace add https://github.com/yash-agarwal-03/videodesk-agents.git` works over HTTPS.
 
 ## Models
 

@@ -36,4 +36,8 @@ Next id is `L-` plus four digits. Scan `memory/learnings.md` for the highest `L-
 
 ## Who writes
 
-Anyone can **draft**. Producer (or the human) accepts into `memory/learnings.md`. Analytics-agent proposes L-ids; it does not silently confirm them.
+Anyone can **draft**. The producer asks the human, and only then adds the lesson to `memory/learnings.md`. Analytics-agent and retention-researcher propose L-ids; they never write to `memory/learnings.md` themselves.
+
+## Updating standards
+
+When a lesson is `confirmed` and changes how videos are made, also update the matching line in `memory/editing-standards.md` and cite the L-id there. Do not change standards from one `open` lesson.

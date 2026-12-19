@@ -9,7 +9,7 @@ description: YouTube claims, licensed music, fair-use labels, and the no-auto-pu
 
 Agents **do not**:
 
-- Upload to YouTube (Studio, Data API, unofficial uploaders, `yt-dlp` reverse, browser automation)
+- Upload to YouTube (Studio, the Data API, any uploader script, or browser automation)
 - Schedule, set visibility, or “hit publish”
 - Change titles/thumbnails on a live listing unless the human is doing G7 themselves
 
@@ -31,8 +31,13 @@ Local `file.exportMedia` is allowed. G7 is human-only.
 ## Claims and on-screen facts
 
 - `fact-log.md` P0s must be closed before G3 and re-checked at G6 if on-screen.
-- Finance: not investment advice. Prefer “this is what the circular says” over “buy this”.
 - If a number will age (repo rate, app ranking), put the **as-of date** on screen.
+
+## India: finance and sponsorship
+
+- **Finance.** Assume the creator is not SEBI-registered unless the friend says otherwise. Explain rules, products, and news; no buy / sell / hold calls on named securities, no promised or implied returns, no “guaranteed”. Prefer “this is what the SEBI / RBI circular says” and link the circular. Add the “explanation, not investment advice” line to the description.
+- **Sponsorship.** If anything in the video is paid, gifted, or affiliate, the human must tick YouTube’s paid-promotion box and the video must say so clearly near the mention, as ASCI’s influencer advertising guidelines expect. Agents flag it at G6; they do not decide it is fine.
+- **People and companies.** Criticism must rest on `fact-log.md` entries. No allegations stated as fact without a primary source (court order, regulator order, filing).
 
 ## YouTube listing (human pastes)
 

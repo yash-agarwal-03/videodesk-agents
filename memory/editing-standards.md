@@ -7,8 +7,8 @@ Read this before outline, script, or FilmCraft work. Channel-specific brand toke
 ## Runtime
 
 - Target **10:00–12:00** program length (not including end-screen linger).
-- Outline in beats that can be spoken in that window. A 2 000-word wall is not a 11-minute video.
-- Chapters: 4–7, each with a reason to stay. YouTube chapter labels ≥ 3 characters; first chapter at `0:00`.
+- Spoken script: about **1,400–1,800 words** (roughly 140–160 words a minute). Past ~1,900 words, cut a beat instead of talking faster.
+- Chapters: 4–7, each with a reason to stay. YouTube needs at least three chapters, each at least 10 seconds long, with the first at `0:00`.
 
 ## Hook (0:00–0:30)
 
@@ -46,15 +46,15 @@ Read this before outline, script, or FilmCraft work. Channel-specific brand toke
 
 Until this channel has Analytics:
 
-- Use public patterns: steepest loss in the first 30s; another dip at the first “anyway…”; chapter titles that spoil the payoff too early hurt clicks-through from the player.
+- Use public patterns: the steepest loss is in the first 30s; another dip often comes at a slow transition (“anyway…”, a second intro); chapter names that give away the payoff remove a reason to keep watching.
 - `retention-researcher` may cite **other** videos’ public graphs only with source URLs, and must not invent percentages for *this* channel.
-- After Analytics exists, `analytics-agent` writes episode `analytics.md` and proposes L-ids. Editing standards here get updated from confirmed learnings, not from one noisy video.
+- After Analytics exists, retention-researcher calls `analytics-agent`, which writes episode `analytics.md`; lesson candidates go to the producer and the human. Editing standards here change only from **confirmed** L-ids, not from one noisy video.
 
 ## QA bar (G6)
 
-P0 (must fix): wrong fact on screen, missed VO word vs script, music louder than VO, copyright-unsafe clip, hook greeting, export not 16:9 HD.
+P0 (must fix): wrong fact on screen, VO differs from the locked script, music louder than VO, unlicensed or unsafe clip, greeting hook, export not 1080p 16:9, offline media in the export.
 
-P1: lower-third typo, late title card, unducked bed for > 2s, missing source label on a chart.
+P1: lower-third typo, late title card, unducked bed for > 2s, missing source label on a chart, loudness more than 1 LU off −14.
 
 P2: taste, alternate b-roll, tighter pause.
 
