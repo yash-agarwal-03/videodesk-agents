@@ -1,6 +1,6 @@
 # VideoDesk Agents
 
-Personal Claude Code plugin for a friend’s long-form YouTube explainers (10–12 minutes, English, Indian audience, tech / finance / news). **Not an Aditya Birla repo.**
+Personal Claude Code plugin for a friend’s long-form YouTube explainers (10–12 minutes, English, Indian audience, tech / finance / news). 
 
 Agents draft scripts, drive FilmCraft on macOS, run independent QA, and log learnings. A human approves every gate. **Agents never upload or publish.**
 
